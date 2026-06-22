@@ -1,0 +1,14 @@
+/home/ol/Projects/CSharpPlayersGuide/Exercises/Countdown/bin/Debug/net9.0/Countdown
+/home/ol/Projects/CSharpPlayersGuide/Exercises/Countdown/bin/Debug/net9.0/Countdown.deps.json
+/home/ol/Projects/CSharpPlayersGuide/Exercises/Countdown/bin/Debug/net9.0/Countdown.runtimeconfig.json
+/home/ol/Projects/CSharpPlayersGuide/Exercises/Countdown/bin/Debug/net9.0/Countdown.dll
+/home/ol/Projects/CSharpPlayersGuide/Exercises/Countdown/bin/Debug/net9.0/Countdown.pdb
+/home/ol/Projects/CSharpPlayersGuide/Exercises/Countdown/obj/Debug/net9.0/Countdown.GeneratedMSBuildEditorConfig.editorconfig
+/home/ol/Projects/CSharpPlayersGuide/Exercises/Countdown/obj/Debug/net9.0/Countdown.AssemblyInfoInputs.cache
+/home/ol/Projects/CSharpPlayersGuide/Exercises/Countdown/obj/Debug/net9.0/Countdown.AssemblyInfo.cs
+/home/ol/Projects/CSharpPlayersGuide/Exercises/Countdown/obj/Debug/net9.0/Countdown.csproj.CoreCompileInputs.cache
+/home/ol/Projects/CSharpPlayersGuide/Exercises/Countdown/obj/Debug/net9.0/Countdown.dll
+/home/ol/Projects/CSharpPlayersGuide/Exercises/Countdown/obj/Debug/net9.0/refint/Countdown.dll
+/home/ol/Projects/CSharpPlayersGuide/Exercises/Countdown/obj/Debug/net9.0/Countdown.pdb
+/home/ol/Projects/CSharpPlayersGuide/Exercises/Countdown/obj/Debug/net9.0/Countdown.genruntimeconfig.cache
+/home/ol/Projects/CSharpPlayersGuide/Exercises/Countdown/obj/Debug/net9.0/ref/Countdown.dll

@@ -1,0 +1,14 @@
+/home/ol/Projects/CSharpPlayersGuide/Exercises/RepairingTheClocktower/bin/Debug/net9.0/RepairingTheClocktower
+/home/ol/Projects/CSharpPlayersGuide/Exercises/RepairingTheClocktower/bin/Debug/net9.0/RepairingTheClocktower.deps.json
+/home/ol/Projects/CSharpPlayersGuide/Exercises/RepairingTheClocktower/bin/Debug/net9.0/RepairingTheClocktower.runtimeconfig.json
+/home/ol/Projects/CSharpPlayersGuide/Exercises/RepairingTheClocktower/bin/Debug/net9.0/RepairingTheClocktower.dll
+/home/ol/Projects/CSharpPlayersGuide/Exercises/RepairingTheClocktower/bin/Debug/net9.0/RepairingTheClocktower.pdb
+/home/ol/Projects/CSharpPlayersGuide/Exercises/RepairingTheClocktower/obj/Debug/net9.0/RepairingTheClocktower.GeneratedMSBuildEditorConfig.editorconfig
+/home/ol/Projects/CSharpPlayersGuide/Exercises/RepairingTheClocktower/obj/Debug/net9.0/RepairingTheClocktower.AssemblyInfoInputs.cache
+/home/ol/Projects/CSharpPlayersGuide/Exercises/RepairingTheClocktower/obj/Debug/net9.0/RepairingTheClocktower.AssemblyInfo.cs
+/home/ol/Projects/CSharpPlayersGuide/Exercises/RepairingTheClocktower/obj/Debug/net9.0/RepairingTheClocktower.csproj.CoreCompileInputs.cache
+/home/ol/Projects/CSharpPlayersGuide/Exercises/RepairingTheClocktower/obj/Debug/net9.0/RepairingTheClocktower.dll
+/home/ol/Projects/CSharpPlayersGuide/Exercises/RepairingTheClocktower/obj/Debug/net9.0/refint/RepairingTheClocktower.dll
+/home/ol/Projects/CSharpPlayersGuide/Exercises/RepairingTheClocktower/obj/Debug/net9.0/RepairingTheClocktower.pdb
+/home/ol/Projects/CSharpPlayersGuide/Exercises/RepairingTheClocktower/obj/Debug/net9.0/RepairingTheClocktower.genruntimeconfig.cache
+/home/ol/Projects/CSharpPlayersGuide/Exercises/RepairingTheClocktower/obj/Debug/net9.0/ref/RepairingTheClocktower.dll

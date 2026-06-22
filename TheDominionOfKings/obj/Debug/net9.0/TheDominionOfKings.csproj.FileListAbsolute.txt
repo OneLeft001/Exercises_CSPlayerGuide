@@ -1,0 +1,14 @@
+/home/ol/Projects/CSharpPlayersGuide/Exercises/TheDominionOfKings/bin/Debug/net9.0/TheDominionOfKings
+/home/ol/Projects/CSharpPlayersGuide/Exercises/TheDominionOfKings/bin/Debug/net9.0/TheDominionOfKings.deps.json
+/home/ol/Projects/CSharpPlayersGuide/Exercises/TheDominionOfKings/bin/Debug/net9.0/TheDominionOfKings.runtimeconfig.json
+/home/ol/Projects/CSharpPlayersGuide/Exercises/TheDominionOfKings/bin/Debug/net9.0/TheDominionOfKings.dll
+/home/ol/Projects/CSharpPlayersGuide/Exercises/TheDominionOfKings/bin/Debug/net9.0/TheDominionOfKings.pdb
+/home/ol/Projects/CSharpPlayersGuide/Exercises/TheDominionOfKings/obj/Debug/net9.0/TheDominionOfKings.GeneratedMSBuildEditorConfig.editorconfig
+/home/ol/Projects/CSharpPlayersGuide/Exercises/TheDominionOfKings/obj/Debug/net9.0/TheDominionOfKings.AssemblyInfoInputs.cache
+/home/ol/Projects/CSharpPlayersGuide/Exercises/TheDominionOfKings/obj/Debug/net9.0/TheDominionOfKings.AssemblyInfo.cs
+/home/ol/Projects/CSharpPlayersGuide/Exercises/TheDominionOfKings/obj/Debug/net9.0/TheDominionOfKings.csproj.CoreCompileInputs.cache
+/home/ol/Projects/CSharpPlayersGuide/Exercises/TheDominionOfKings/obj/Debug/net9.0/TheDominionOfKings.dll
+/home/ol/Projects/CSharpPlayersGuide/Exercises/TheDominionOfKings/obj/Debug/net9.0/refint/TheDominionOfKings.dll
+/home/ol/Projects/CSharpPlayersGuide/Exercises/TheDominionOfKings/obj/Debug/net9.0/TheDominionOfKings.pdb
+/home/ol/Projects/CSharpPlayersGuide/Exercises/TheDominionOfKings/obj/Debug/net9.0/TheDominionOfKings.genruntimeconfig.cache
+/home/ol/Projects/CSharpPlayersGuide/Exercises/TheDominionOfKings/obj/Debug/net9.0/ref/TheDominionOfKings.dll

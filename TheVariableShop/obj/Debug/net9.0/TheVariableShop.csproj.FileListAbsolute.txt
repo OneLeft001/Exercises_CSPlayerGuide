@@ -1,0 +1,14 @@
+/home/ol/Projects/CSharpPlayersGuide/Exercises/TheVariableShop/bin/Debug/net9.0/TheVariableShop
+/home/ol/Projects/CSharpPlayersGuide/Exercises/TheVariableShop/bin/Debug/net9.0/TheVariableShop.deps.json
+/home/ol/Projects/CSharpPlayersGuide/Exercises/TheVariableShop/bin/Debug/net9.0/TheVariableShop.runtimeconfig.json
+/home/ol/Projects/CSharpPlayersGuide/Exercises/TheVariableShop/bin/Debug/net9.0/TheVariableShop.dll
+/home/ol/Projects/CSharpPlayersGuide/Exercises/TheVariableShop/bin/Debug/net9.0/TheVariableShop.pdb
+/home/ol/Projects/CSharpPlayersGuide/Exercises/TheVariableShop/obj/Debug/net9.0/TheVariableShop.GeneratedMSBuildEditorConfig.editorconfig
+/home/ol/Projects/CSharpPlayersGuide/Exercises/TheVariableShop/obj/Debug/net9.0/TheVariableShop.AssemblyInfoInputs.cache
+/home/ol/Projects/CSharpPlayersGuide/Exercises/TheVariableShop/obj/Debug/net9.0/TheVariableShop.AssemblyInfo.cs
+/home/ol/Projects/CSharpPlayersGuide/Exercises/TheVariableShop/obj/Debug/net9.0/TheVariableShop.csproj.CoreCompileInputs.cache
+/home/ol/Projects/CSharpPlayersGuide/Exercises/TheVariableShop/obj/Debug/net9.0/TheVariableShop.dll
+/home/ol/Projects/CSharpPlayersGuide/Exercises/TheVariableShop/obj/Debug/net9.0/refint/TheVariableShop.dll
+/home/ol/Projects/CSharpPlayersGuide/Exercises/TheVariableShop/obj/Debug/net9.0/TheVariableShop.pdb
+/home/ol/Projects/CSharpPlayersGuide/Exercises/TheVariableShop/obj/Debug/net9.0/TheVariableShop.genruntimeconfig.cache
+/home/ol/Projects/CSharpPlayersGuide/Exercises/TheVariableShop/obj/Debug/net9.0/ref/TheVariableShop.dll

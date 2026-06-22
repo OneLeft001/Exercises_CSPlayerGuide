@@ -1,0 +1,14 @@
+/home/ol/Projects/CSharpPlayersGuide/Exercises/ThePrototype/bin/Debug/net9.0/ThePrototype
+/home/ol/Projects/CSharpPlayersGuide/Exercises/ThePrototype/bin/Debug/net9.0/ThePrototype.deps.json
+/home/ol/Projects/CSharpPlayersGuide/Exercises/ThePrototype/bin/Debug/net9.0/ThePrototype.runtimeconfig.json
+/home/ol/Projects/CSharpPlayersGuide/Exercises/ThePrototype/bin/Debug/net9.0/ThePrototype.dll
+/home/ol/Projects/CSharpPlayersGuide/Exercises/ThePrototype/bin/Debug/net9.0/ThePrototype.pdb
+/home/ol/Projects/CSharpPlayersGuide/Exercises/ThePrototype/obj/Debug/net9.0/ThePrototype.GeneratedMSBuildEditorConfig.editorconfig
+/home/ol/Projects/CSharpPlayersGuide/Exercises/ThePrototype/obj/Debug/net9.0/ThePrototype.AssemblyInfoInputs.cache
+/home/ol/Projects/CSharpPlayersGuide/Exercises/ThePrototype/obj/Debug/net9.0/ThePrototype.AssemblyInfo.cs
+/home/ol/Projects/CSharpPlayersGuide/Exercises/ThePrototype/obj/Debug/net9.0/ThePrototype.csproj.CoreCompileInputs.cache
+/home/ol/Projects/CSharpPlayersGuide/Exercises/ThePrototype/obj/Debug/net9.0/ThePrototype.dll
+/home/ol/Projects/CSharpPlayersGuide/Exercises/ThePrototype/obj/Debug/net9.0/refint/ThePrototype.dll
+/home/ol/Projects/CSharpPlayersGuide/Exercises/ThePrototype/obj/Debug/net9.0/ThePrototype.pdb
+/home/ol/Projects/CSharpPlayersGuide/Exercises/ThePrototype/obj/Debug/net9.0/ThePrototype.genruntimeconfig.cache
+/home/ol/Projects/CSharpPlayersGuide/Exercises/ThePrototype/obj/Debug/net9.0/ref/ThePrototype.dll

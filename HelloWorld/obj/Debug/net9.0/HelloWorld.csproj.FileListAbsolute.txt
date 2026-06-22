@@ -1,0 +1,14 @@
+/home/ol/Projects/CSharpPlayersGuide/Exercises/HelloWorld/bin/Debug/net9.0/HelloWorld
+/home/ol/Projects/CSharpPlayersGuide/Exercises/HelloWorld/bin/Debug/net9.0/HelloWorld.deps.json
+/home/ol/Projects/CSharpPlayersGuide/Exercises/HelloWorld/bin/Debug/net9.0/HelloWorld.runtimeconfig.json
+/home/ol/Projects/CSharpPlayersGuide/Exercises/HelloWorld/bin/Debug/net9.0/HelloWorld.dll
+/home/ol/Projects/CSharpPlayersGuide/Exercises/HelloWorld/bin/Debug/net9.0/HelloWorld.pdb
+/home/ol/Projects/CSharpPlayersGuide/Exercises/HelloWorld/obj/Debug/net9.0/HelloWorld.GeneratedMSBuildEditorConfig.editorconfig
+/home/ol/Projects/CSharpPlayersGuide/Exercises/HelloWorld/obj/Debug/net9.0/HelloWorld.AssemblyInfoInputs.cache
+/home/ol/Projects/CSharpPlayersGuide/Exercises/HelloWorld/obj/Debug/net9.0/HelloWorld.AssemblyInfo.cs
+/home/ol/Projects/CSharpPlayersGuide/Exercises/HelloWorld/obj/Debug/net9.0/HelloWorld.csproj.CoreCompileInputs.cache
+/home/ol/Projects/CSharpPlayersGuide/Exercises/HelloWorld/obj/Debug/net9.0/HelloWorld.dll
+/home/ol/Projects/CSharpPlayersGuide/Exercises/HelloWorld/obj/Debug/net9.0/refint/HelloWorld.dll
+/home/ol/Projects/CSharpPlayersGuide/Exercises/HelloWorld/obj/Debug/net9.0/HelloWorld.pdb
+/home/ol/Projects/CSharpPlayersGuide/Exercises/HelloWorld/obj/Debug/net9.0/HelloWorld.genruntimeconfig.cache
+/home/ol/Projects/CSharpPlayersGuide/Exercises/HelloWorld/obj/Debug/net9.0/ref/HelloWorld.dll

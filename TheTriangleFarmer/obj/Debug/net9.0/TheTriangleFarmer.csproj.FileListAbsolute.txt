@@ -1,0 +1,14 @@
+/home/ol/Projects/CSharpPlayersGuide/Exercises/TheTriangleFarmer/bin/Debug/net9.0/TheTriangleFarmer
+/home/ol/Projects/CSharpPlayersGuide/Exercises/TheTriangleFarmer/bin/Debug/net9.0/TheTriangleFarmer.deps.json
+/home/ol/Projects/CSharpPlayersGuide/Exercises/TheTriangleFarmer/bin/Debug/net9.0/TheTriangleFarmer.runtimeconfig.json
+/home/ol/Projects/CSharpPlayersGuide/Exercises/TheTriangleFarmer/bin/Debug/net9.0/TheTriangleFarmer.dll
+/home/ol/Projects/CSharpPlayersGuide/Exercises/TheTriangleFarmer/bin/Debug/net9.0/TheTriangleFarmer.pdb
+/home/ol/Projects/CSharpPlayersGuide/Exercises/TheTriangleFarmer/obj/Debug/net9.0/TheTriangleFarmer.GeneratedMSBuildEditorConfig.editorconfig
+/home/ol/Projects/CSharpPlayersGuide/Exercises/TheTriangleFarmer/obj/Debug/net9.0/TheTriangleFarmer.AssemblyInfoInputs.cache
+/home/ol/Projects/CSharpPlayersGuide/Exercises/TheTriangleFarmer/obj/Debug/net9.0/TheTriangleFarmer.AssemblyInfo.cs
+/home/ol/Projects/CSharpPlayersGuide/Exercises/TheTriangleFarmer/obj/Debug/net9.0/TheTriangleFarmer.csproj.CoreCompileInputs.cache
+/home/ol/Projects/CSharpPlayersGuide/Exercises/TheTriangleFarmer/obj/Debug/net9.0/TheTriangleFarmer.dll
+/home/ol/Projects/CSharpPlayersGuide/Exercises/TheTriangleFarmer/obj/Debug/net9.0/refint/TheTriangleFarmer.dll
+/home/ol/Projects/CSharpPlayersGuide/Exercises/TheTriangleFarmer/obj/Debug/net9.0/TheTriangleFarmer.pdb
+/home/ol/Projects/CSharpPlayersGuide/Exercises/TheTriangleFarmer/obj/Debug/net9.0/TheTriangleFarmer.genruntimeconfig.cache
+/home/ol/Projects/CSharpPlayersGuide/Exercises/TheTriangleFarmer/obj/Debug/net9.0/ref/TheTriangleFarmer.dll

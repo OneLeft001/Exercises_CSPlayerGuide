@@ -1,0 +1,14 @@
+/home/ol/Projects/CSharpPlayersGuide/Exercises/TakingANumber/bin/Debug/net9.0/TakingANumber
+/home/ol/Projects/CSharpPlayersGuide/Exercises/TakingANumber/bin/Debug/net9.0/TakingANumber.deps.json
+/home/ol/Projects/CSharpPlayersGuide/Exercises/TakingANumber/bin/Debug/net9.0/TakingANumber.runtimeconfig.json
+/home/ol/Projects/CSharpPlayersGuide/Exercises/TakingANumber/bin/Debug/net9.0/TakingANumber.dll
+/home/ol/Projects/CSharpPlayersGuide/Exercises/TakingANumber/bin/Debug/net9.0/TakingANumber.pdb
+/home/ol/Projects/CSharpPlayersGuide/Exercises/TakingANumber/obj/Debug/net9.0/TakingANumber.GeneratedMSBuildEditorConfig.editorconfig
+/home/ol/Projects/CSharpPlayersGuide/Exercises/TakingANumber/obj/Debug/net9.0/TakingANumber.AssemblyInfoInputs.cache
+/home/ol/Projects/CSharpPlayersGuide/Exercises/TakingANumber/obj/Debug/net9.0/TakingANumber.AssemblyInfo.cs
+/home/ol/Projects/CSharpPlayersGuide/Exercises/TakingANumber/obj/Debug/net9.0/TakingANumber.csproj.CoreCompileInputs.cache
+/home/ol/Projects/CSharpPlayersGuide/Exercises/TakingANumber/obj/Debug/net9.0/TakingANumber.dll
+/home/ol/Projects/CSharpPlayersGuide/Exercises/TakingANumber/obj/Debug/net9.0/refint/TakingANumber.dll
+/home/ol/Projects/CSharpPlayersGuide/Exercises/TakingANumber/obj/Debug/net9.0/TakingANumber.pdb
+/home/ol/Projects/CSharpPlayersGuide/Exercises/TakingANumber/obj/Debug/net9.0/TakingANumber.genruntimeconfig.cache
+/home/ol/Projects/CSharpPlayersGuide/Exercises/TakingANumber/obj/Debug/net9.0/ref/TakingANumber.dll

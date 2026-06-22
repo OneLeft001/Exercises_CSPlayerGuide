@@ -1,0 +1,14 @@
+/home/ol/Projects/CSharpPlayersGuide/Exercises/HuntingTheManticore/bin/Debug/net9.0/HuntingTheManticore
+/home/ol/Projects/CSharpPlayersGuide/Exercises/HuntingTheManticore/bin/Debug/net9.0/HuntingTheManticore.deps.json
+/home/ol/Projects/CSharpPlayersGuide/Exercises/HuntingTheManticore/bin/Debug/net9.0/HuntingTheManticore.runtimeconfig.json
+/home/ol/Projects/CSharpPlayersGuide/Exercises/HuntingTheManticore/bin/Debug/net9.0/HuntingTheManticore.dll
+/home/ol/Projects/CSharpPlayersGuide/Exercises/HuntingTheManticore/bin/Debug/net9.0/HuntingTheManticore.pdb
+/home/ol/Projects/CSharpPlayersGuide/Exercises/HuntingTheManticore/obj/Debug/net9.0/HuntingTheManticore.GeneratedMSBuildEditorConfig.editorconfig
+/home/ol/Projects/CSharpPlayersGuide/Exercises/HuntingTheManticore/obj/Debug/net9.0/HuntingTheManticore.AssemblyInfoInputs.cache
+/home/ol/Projects/CSharpPlayersGuide/Exercises/HuntingTheManticore/obj/Debug/net9.0/HuntingTheManticore.AssemblyInfo.cs
+/home/ol/Projects/CSharpPlayersGuide/Exercises/HuntingTheManticore/obj/Debug/net9.0/HuntingTheManticore.csproj.CoreCompileInputs.cache
+/home/ol/Projects/CSharpPlayersGuide/Exercises/HuntingTheManticore/obj/Debug/net9.0/HuntingTheManticore.dll
+/home/ol/Projects/CSharpPlayersGuide/Exercises/HuntingTheManticore/obj/Debug/net9.0/refint/HuntingTheManticore.dll
+/home/ol/Projects/CSharpPlayersGuide/Exercises/HuntingTheManticore/obj/Debug/net9.0/HuntingTheManticore.pdb
+/home/ol/Projects/CSharpPlayersGuide/Exercises/HuntingTheManticore/obj/Debug/net9.0/HuntingTheManticore.genruntimeconfig.cache
+/home/ol/Projects/CSharpPlayersGuide/Exercises/HuntingTheManticore/obj/Debug/net9.0/ref/HuntingTheManticore.dll

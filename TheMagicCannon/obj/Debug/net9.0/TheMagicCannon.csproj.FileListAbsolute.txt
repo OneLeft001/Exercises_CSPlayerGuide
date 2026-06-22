@@ -1,0 +1,14 @@
+/home/ol/Projects/CSharpPlayersGuide/Exercises/TheMagicCannon/bin/Debug/net9.0/TheMagicCannon
+/home/ol/Projects/CSharpPlayersGuide/Exercises/TheMagicCannon/bin/Debug/net9.0/TheMagicCannon.deps.json
+/home/ol/Projects/CSharpPlayersGuide/Exercises/TheMagicCannon/bin/Debug/net9.0/TheMagicCannon.runtimeconfig.json
+/home/ol/Projects/CSharpPlayersGuide/Exercises/TheMagicCannon/bin/Debug/net9.0/TheMagicCannon.dll
+/home/ol/Projects/CSharpPlayersGuide/Exercises/TheMagicCannon/bin/Debug/net9.0/TheMagicCannon.pdb
+/home/ol/Projects/CSharpPlayersGuide/Exercises/TheMagicCannon/obj/Debug/net9.0/TheMagicCannon.GeneratedMSBuildEditorConfig.editorconfig
+/home/ol/Projects/CSharpPlayersGuide/Exercises/TheMagicCannon/obj/Debug/net9.0/TheMagicCannon.AssemblyInfoInputs.cache
+/home/ol/Projects/CSharpPlayersGuide/Exercises/TheMagicCannon/obj/Debug/net9.0/TheMagicCannon.AssemblyInfo.cs
+/home/ol/Projects/CSharpPlayersGuide/Exercises/TheMagicCannon/obj/Debug/net9.0/TheMagicCannon.csproj.CoreCompileInputs.cache
+/home/ol/Projects/CSharpPlayersGuide/Exercises/TheMagicCannon/obj/Debug/net9.0/TheMagicCannon.dll
+/home/ol/Projects/CSharpPlayersGuide/Exercises/TheMagicCannon/obj/Debug/net9.0/refint/TheMagicCannon.dll
+/home/ol/Projects/CSharpPlayersGuide/Exercises/TheMagicCannon/obj/Debug/net9.0/TheMagicCannon.pdb
+/home/ol/Projects/CSharpPlayersGuide/Exercises/TheMagicCannon/obj/Debug/net9.0/TheMagicCannon.genruntimeconfig.cache
+/home/ol/Projects/CSharpPlayersGuide/Exercises/TheMagicCannon/obj/Debug/net9.0/ref/TheMagicCannon.dll

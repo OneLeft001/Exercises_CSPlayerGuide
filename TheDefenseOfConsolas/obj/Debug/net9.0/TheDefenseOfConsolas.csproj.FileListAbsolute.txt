@@ -1,0 +1,14 @@
+/home/ol/Projects/CSharpPlayersGuide/Exercises/TheDefenseOfConsolas/bin/Debug/net9.0/TheDefenseOfConsolas
+/home/ol/Projects/CSharpPlayersGuide/Exercises/TheDefenseOfConsolas/bin/Debug/net9.0/TheDefenseOfConsolas.deps.json
+/home/ol/Projects/CSharpPlayersGuide/Exercises/TheDefenseOfConsolas/bin/Debug/net9.0/TheDefenseOfConsolas.runtimeconfig.json
+/home/ol/Projects/CSharpPlayersGuide/Exercises/TheDefenseOfConsolas/bin/Debug/net9.0/TheDefenseOfConsolas.dll
+/home/ol/Projects/CSharpPlayersGuide/Exercises/TheDefenseOfConsolas/bin/Debug/net9.0/TheDefenseOfConsolas.pdb
+/home/ol/Projects/CSharpPlayersGuide/Exercises/TheDefenseOfConsolas/obj/Debug/net9.0/TheDefenseOfConsolas.GeneratedMSBuildEditorConfig.editorconfig
+/home/ol/Projects/CSharpPlayersGuide/Exercises/TheDefenseOfConsolas/obj/Debug/net9.0/TheDefenseOfConsolas.AssemblyInfoInputs.cache
+/home/ol/Projects/CSharpPlayersGuide/Exercises/TheDefenseOfConsolas/obj/Debug/net9.0/TheDefenseOfConsolas.AssemblyInfo.cs
+/home/ol/Projects/CSharpPlayersGuide/Exercises/TheDefenseOfConsolas/obj/Debug/net9.0/TheDefenseOfConsolas.csproj.CoreCompileInputs.cache
+/home/ol/Projects/CSharpPlayersGuide/Exercises/TheDefenseOfConsolas/obj/Debug/net9.0/TheDefenseOfConsolas.dll
+/home/ol/Projects/CSharpPlayersGuide/Exercises/TheDefenseOfConsolas/obj/Debug/net9.0/refint/TheDefenseOfConsolas.dll
+/home/ol/Projects/CSharpPlayersGuide/Exercises/TheDefenseOfConsolas/obj/Debug/net9.0/TheDefenseOfConsolas.pdb
+/home/ol/Projects/CSharpPlayersGuide/Exercises/TheDefenseOfConsolas/obj/Debug/net9.0/TheDefenseOfConsolas.genruntimeconfig.cache
+/home/ol/Projects/CSharpPlayersGuide/Exercises/TheDefenseOfConsolas/obj/Debug/net9.0/ref/TheDefenseOfConsolas.dll

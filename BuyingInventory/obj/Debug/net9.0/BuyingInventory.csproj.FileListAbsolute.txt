@@ -1,0 +1,14 @@
+/home/ol/Projects/CSharpPlayersGuide/Exercises/BuyingInventory/bin/Debug/net9.0/BuyingInventory
+/home/ol/Projects/CSharpPlayersGuide/Exercises/BuyingInventory/bin/Debug/net9.0/BuyingInventory.deps.json
+/home/ol/Projects/CSharpPlayersGuide/Exercises/BuyingInventory/bin/Debug/net9.0/BuyingInventory.runtimeconfig.json
+/home/ol/Projects/CSharpPlayersGuide/Exercises/BuyingInventory/bin/Debug/net9.0/BuyingInventory.dll
+/home/ol/Projects/CSharpPlayersGuide/Exercises/BuyingInventory/bin/Debug/net9.0/BuyingInventory.pdb
+/home/ol/Projects/CSharpPlayersGuide/Exercises/BuyingInventory/obj/Debug/net9.0/BuyingInventory.GeneratedMSBuildEditorConfig.editorconfig
+/home/ol/Projects/CSharpPlayersGuide/Exercises/BuyingInventory/obj/Debug/net9.0/BuyingInventory.AssemblyInfoInputs.cache
+/home/ol/Projects/CSharpPlayersGuide/Exercises/BuyingInventory/obj/Debug/net9.0/BuyingInventory.AssemblyInfo.cs
+/home/ol/Projects/CSharpPlayersGuide/Exercises/BuyingInventory/obj/Debug/net9.0/BuyingInventory.csproj.CoreCompileInputs.cache
+/home/ol/Projects/CSharpPlayersGuide/Exercises/BuyingInventory/obj/Debug/net9.0/BuyingInventory.dll
+/home/ol/Projects/CSharpPlayersGuide/Exercises/BuyingInventory/obj/Debug/net9.0/refint/BuyingInventory.dll
+/home/ol/Projects/CSharpPlayersGuide/Exercises/BuyingInventory/obj/Debug/net9.0/BuyingInventory.pdb
+/home/ol/Projects/CSharpPlayersGuide/Exercises/BuyingInventory/obj/Debug/net9.0/BuyingInventory.genruntimeconfig.cache
+/home/ol/Projects/CSharpPlayersGuide/Exercises/BuyingInventory/obj/Debug/net9.0/ref/BuyingInventory.dll

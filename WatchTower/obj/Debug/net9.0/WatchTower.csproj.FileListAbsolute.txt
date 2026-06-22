@@ -1,0 +1,14 @@
+/home/ol/Projects/CSharpPlayersGuide/Exercises/WatchTower/bin/Debug/net9.0/WatchTower
+/home/ol/Projects/CSharpPlayersGuide/Exercises/WatchTower/bin/Debug/net9.0/WatchTower.deps.json
+/home/ol/Projects/CSharpPlayersGuide/Exercises/WatchTower/bin/Debug/net9.0/WatchTower.runtimeconfig.json
+/home/ol/Projects/CSharpPlayersGuide/Exercises/WatchTower/bin/Debug/net9.0/WatchTower.dll
+/home/ol/Projects/CSharpPlayersGuide/Exercises/WatchTower/bin/Debug/net9.0/WatchTower.pdb
+/home/ol/Projects/CSharpPlayersGuide/Exercises/WatchTower/obj/Debug/net9.0/WatchTower.GeneratedMSBuildEditorConfig.editorconfig
+/home/ol/Projects/CSharpPlayersGuide/Exercises/WatchTower/obj/Debug/net9.0/WatchTower.AssemblyInfoInputs.cache
+/home/ol/Projects/CSharpPlayersGuide/Exercises/WatchTower/obj/Debug/net9.0/WatchTower.AssemblyInfo.cs
+/home/ol/Projects/CSharpPlayersGuide/Exercises/WatchTower/obj/Debug/net9.0/WatchTower.csproj.CoreCompileInputs.cache
+/home/ol/Projects/CSharpPlayersGuide/Exercises/WatchTower/obj/Debug/net9.0/WatchTower.dll
+/home/ol/Projects/CSharpPlayersGuide/Exercises/WatchTower/obj/Debug/net9.0/refint/WatchTower.dll
+/home/ol/Projects/CSharpPlayersGuide/Exercises/WatchTower/obj/Debug/net9.0/WatchTower.pdb
+/home/ol/Projects/CSharpPlayersGuide/Exercises/WatchTower/obj/Debug/net9.0/WatchTower.genruntimeconfig.cache
+/home/ol/Projects/CSharpPlayersGuide/Exercises/WatchTower/obj/Debug/net9.0/ref/WatchTower.dll

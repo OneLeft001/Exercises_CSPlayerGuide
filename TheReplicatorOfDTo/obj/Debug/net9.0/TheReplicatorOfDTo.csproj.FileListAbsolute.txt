@@ -1,0 +1,14 @@
+/home/ol/Projects/CSharpPlayersGuide/Exercises/TheReplicatorOfDTo/obj/Debug/net9.0/TheReplicatorOfDTo.GeneratedMSBuildEditorConfig.editorconfig
+/home/ol/Projects/CSharpPlayersGuide/Exercises/TheReplicatorOfDTo/obj/Debug/net9.0/TheReplicatorOfDTo.AssemblyInfoInputs.cache
+/home/ol/Projects/CSharpPlayersGuide/Exercises/TheReplicatorOfDTo/obj/Debug/net9.0/TheReplicatorOfDTo.AssemblyInfo.cs
+/home/ol/Projects/CSharpPlayersGuide/Exercises/TheReplicatorOfDTo/obj/Debug/net9.0/TheReplicatorOfDTo.csproj.CoreCompileInputs.cache
+/home/ol/Projects/CSharpPlayersGuide/Exercises/TheReplicatorOfDTo/bin/Debug/net9.0/TheReplicatorOfDTo
+/home/ol/Projects/CSharpPlayersGuide/Exercises/TheReplicatorOfDTo/bin/Debug/net9.0/TheReplicatorOfDTo.deps.json
+/home/ol/Projects/CSharpPlayersGuide/Exercises/TheReplicatorOfDTo/bin/Debug/net9.0/TheReplicatorOfDTo.runtimeconfig.json
+/home/ol/Projects/CSharpPlayersGuide/Exercises/TheReplicatorOfDTo/bin/Debug/net9.0/TheReplicatorOfDTo.dll
+/home/ol/Projects/CSharpPlayersGuide/Exercises/TheReplicatorOfDTo/bin/Debug/net9.0/TheReplicatorOfDTo.pdb
+/home/ol/Projects/CSharpPlayersGuide/Exercises/TheReplicatorOfDTo/obj/Debug/net9.0/TheReplicatorOfDTo.dll
+/home/ol/Projects/CSharpPlayersGuide/Exercises/TheReplicatorOfDTo/obj/Debug/net9.0/refint/TheReplicatorOfDTo.dll
+/home/ol/Projects/CSharpPlayersGuide/Exercises/TheReplicatorOfDTo/obj/Debug/net9.0/TheReplicatorOfDTo.pdb
+/home/ol/Projects/CSharpPlayersGuide/Exercises/TheReplicatorOfDTo/obj/Debug/net9.0/TheReplicatorOfDTo.genruntimeconfig.cache
+/home/ol/Projects/CSharpPlayersGuide/Exercises/TheReplicatorOfDTo/obj/Debug/net9.0/ref/TheReplicatorOfDTo.dll

@@ -1,0 +1,14 @@
+/home/ol/Projects/CSharpPlayersGuide/Exercises/SimulasSoup/bin/Debug/net9.0/SimulasSoup
+/home/ol/Projects/CSharpPlayersGuide/Exercises/SimulasSoup/bin/Debug/net9.0/SimulasSoup.deps.json
+/home/ol/Projects/CSharpPlayersGuide/Exercises/SimulasSoup/bin/Debug/net9.0/SimulasSoup.runtimeconfig.json
+/home/ol/Projects/CSharpPlayersGuide/Exercises/SimulasSoup/bin/Debug/net9.0/SimulasSoup.dll
+/home/ol/Projects/CSharpPlayersGuide/Exercises/SimulasSoup/bin/Debug/net9.0/SimulasSoup.pdb
+/home/ol/Projects/CSharpPlayersGuide/Exercises/SimulasSoup/obj/Debug/net9.0/SimulasSoup.GeneratedMSBuildEditorConfig.editorconfig
+/home/ol/Projects/CSharpPlayersGuide/Exercises/SimulasSoup/obj/Debug/net9.0/SimulasSoup.AssemblyInfoInputs.cache
+/home/ol/Projects/CSharpPlayersGuide/Exercises/SimulasSoup/obj/Debug/net9.0/SimulasSoup.AssemblyInfo.cs
+/home/ol/Projects/CSharpPlayersGuide/Exercises/SimulasSoup/obj/Debug/net9.0/SimulasSoup.csproj.CoreCompileInputs.cache
+/home/ol/Projects/CSharpPlayersGuide/Exercises/SimulasSoup/obj/Debug/net9.0/SimulasSoup.dll
+/home/ol/Projects/CSharpPlayersGuide/Exercises/SimulasSoup/obj/Debug/net9.0/refint/SimulasSoup.dll
+/home/ol/Projects/CSharpPlayersGuide/Exercises/SimulasSoup/obj/Debug/net9.0/SimulasSoup.pdb
+/home/ol/Projects/CSharpPlayersGuide/Exercises/SimulasSoup/obj/Debug/net9.0/SimulasSoup.genruntimeconfig.cache
+/home/ol/Projects/CSharpPlayersGuide/Exercises/SimulasSoup/obj/Debug/net9.0/ref/SimulasSoup.dll

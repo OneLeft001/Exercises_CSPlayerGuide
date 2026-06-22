@@ -1,0 +1,14 @@
+/home/ol/Projects/CSharpPlayersGuide/Exercises/ThePoint/bin/Debug/net9.0/ThePoint
+/home/ol/Projects/CSharpPlayersGuide/Exercises/ThePoint/bin/Debug/net9.0/ThePoint.deps.json
+/home/ol/Projects/CSharpPlayersGuide/Exercises/ThePoint/bin/Debug/net9.0/ThePoint.runtimeconfig.json
+/home/ol/Projects/CSharpPlayersGuide/Exercises/ThePoint/bin/Debug/net9.0/ThePoint.dll
+/home/ol/Projects/CSharpPlayersGuide/Exercises/ThePoint/bin/Debug/net9.0/ThePoint.pdb
+/home/ol/Projects/CSharpPlayersGuide/Exercises/ThePoint/obj/Debug/net9.0/ThePoint.GeneratedMSBuildEditorConfig.editorconfig
+/home/ol/Projects/CSharpPlayersGuide/Exercises/ThePoint/obj/Debug/net9.0/ThePoint.AssemblyInfoInputs.cache
+/home/ol/Projects/CSharpPlayersGuide/Exercises/ThePoint/obj/Debug/net9.0/ThePoint.AssemblyInfo.cs
+/home/ol/Projects/CSharpPlayersGuide/Exercises/ThePoint/obj/Debug/net9.0/ThePoint.csproj.CoreCompileInputs.cache
+/home/ol/Projects/CSharpPlayersGuide/Exercises/ThePoint/obj/Debug/net9.0/ThePoint.dll
+/home/ol/Projects/CSharpPlayersGuide/Exercises/ThePoint/obj/Debug/net9.0/refint/ThePoint.dll
+/home/ol/Projects/CSharpPlayersGuide/Exercises/ThePoint/obj/Debug/net9.0/ThePoint.pdb
+/home/ol/Projects/CSharpPlayersGuide/Exercises/ThePoint/obj/Debug/net9.0/ThePoint.genruntimeconfig.cache
+/home/ol/Projects/CSharpPlayersGuide/Exercises/ThePoint/obj/Debug/net9.0/ref/ThePoint.dll

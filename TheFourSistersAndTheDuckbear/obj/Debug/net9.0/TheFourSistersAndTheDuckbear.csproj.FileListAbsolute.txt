@@ -1,0 +1,14 @@
+/home/ol/Projects/CSharpPlayersGuide/Exercises/TheFourSistersAndTheDuckbear/bin/Debug/net9.0/TheFourSistersAndTheDuckbear
+/home/ol/Projects/CSharpPlayersGuide/Exercises/TheFourSistersAndTheDuckbear/bin/Debug/net9.0/TheFourSistersAndTheDuckbear.deps.json
+/home/ol/Projects/CSharpPlayersGuide/Exercises/TheFourSistersAndTheDuckbear/bin/Debug/net9.0/TheFourSistersAndTheDuckbear.runtimeconfig.json
+/home/ol/Projects/CSharpPlayersGuide/Exercises/TheFourSistersAndTheDuckbear/bin/Debug/net9.0/TheFourSistersAndTheDuckbear.dll
+/home/ol/Projects/CSharpPlayersGuide/Exercises/TheFourSistersAndTheDuckbear/bin/Debug/net9.0/TheFourSistersAndTheDuckbear.pdb
+/home/ol/Projects/CSharpPlayersGuide/Exercises/TheFourSistersAndTheDuckbear/obj/Debug/net9.0/TheFourSistersAndTheDuckbear.GeneratedMSBuildEditorConfig.editorconfig
+/home/ol/Projects/CSharpPlayersGuide/Exercises/TheFourSistersAndTheDuckbear/obj/Debug/net9.0/TheFourSistersAndTheDuckbear.AssemblyInfoInputs.cache
+/home/ol/Projects/CSharpPlayersGuide/Exercises/TheFourSistersAndTheDuckbear/obj/Debug/net9.0/TheFourSistersAndTheDuckbear.AssemblyInfo.cs
+/home/ol/Projects/CSharpPlayersGuide/Exercises/TheFourSistersAndTheDuckbear/obj/Debug/net9.0/TheFourSistersAndTheDuckbear.csproj.CoreCompileInputs.cache
+/home/ol/Projects/CSharpPlayersGuide/Exercises/TheFourSistersAndTheDuckbear/obj/Debug/net9.0/TheFourSistersAndTheDuckbear.dll
+/home/ol/Projects/CSharpPlayersGuide/Exercises/TheFourSistersAndTheDuckbear/obj/Debug/net9.0/refint/TheFourSistersAndTheDuckbear.dll
+/home/ol/Projects/CSharpPlayersGuide/Exercises/TheFourSistersAndTheDuckbear/obj/Debug/net9.0/TheFourSistersAndTheDuckbear.pdb
+/home/ol/Projects/CSharpPlayersGuide/Exercises/TheFourSistersAndTheDuckbear/obj/Debug/net9.0/TheFourSistersAndTheDuckbear.genruntimeconfig.cache
+/home/ol/Projects/CSharpPlayersGuide/Exercises/TheFourSistersAndTheDuckbear/obj/Debug/net9.0/ref/TheFourSistersAndTheDuckbear.dll

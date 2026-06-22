@@ -1,0 +1,14 @@
+/home/ol/Projects/CSharpPlayersGuide/Exercises/VinFletchersArrows/bin/Debug/net9.0/VinFletchersArrows
+/home/ol/Projects/CSharpPlayersGuide/Exercises/VinFletchersArrows/bin/Debug/net9.0/VinFletchersArrows.deps.json
+/home/ol/Projects/CSharpPlayersGuide/Exercises/VinFletchersArrows/bin/Debug/net9.0/VinFletchersArrows.runtimeconfig.json
+/home/ol/Projects/CSharpPlayersGuide/Exercises/VinFletchersArrows/bin/Debug/net9.0/VinFletchersArrows.dll
+/home/ol/Projects/CSharpPlayersGuide/Exercises/VinFletchersArrows/bin/Debug/net9.0/VinFletchersArrows.pdb
+/home/ol/Projects/CSharpPlayersGuide/Exercises/VinFletchersArrows/obj/Debug/net9.0/VinFletchersArrows.GeneratedMSBuildEditorConfig.editorconfig
+/home/ol/Projects/CSharpPlayersGuide/Exercises/VinFletchersArrows/obj/Debug/net9.0/VinFletchersArrows.AssemblyInfoInputs.cache
+/home/ol/Projects/CSharpPlayersGuide/Exercises/VinFletchersArrows/obj/Debug/net9.0/VinFletchersArrows.AssemblyInfo.cs
+/home/ol/Projects/CSharpPlayersGuide/Exercises/VinFletchersArrows/obj/Debug/net9.0/VinFletchersArrows.csproj.CoreCompileInputs.cache
+/home/ol/Projects/CSharpPlayersGuide/Exercises/VinFletchersArrows/obj/Debug/net9.0/VinFletchersArrows.dll
+/home/ol/Projects/CSharpPlayersGuide/Exercises/VinFletchersArrows/obj/Debug/net9.0/refint/VinFletchersArrows.dll
+/home/ol/Projects/CSharpPlayersGuide/Exercises/VinFletchersArrows/obj/Debug/net9.0/VinFletchersArrows.pdb
+/home/ol/Projects/CSharpPlayersGuide/Exercises/VinFletchersArrows/obj/Debug/net9.0/VinFletchersArrows.genruntimeconfig.cache
+/home/ol/Projects/CSharpPlayersGuide/Exercises/VinFletchersArrows/obj/Debug/net9.0/ref/VinFletchersArrows.dll

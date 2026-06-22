@@ -1,0 +1,14 @@
+/home/ol/Projects/CSharpPlayersGuide/Exercises/TheLawsOfFreach/bin/Debug/net9.0/TheLawsOfFreach
+/home/ol/Projects/CSharpPlayersGuide/Exercises/TheLawsOfFreach/bin/Debug/net9.0/TheLawsOfFreach.deps.json
+/home/ol/Projects/CSharpPlayersGuide/Exercises/TheLawsOfFreach/bin/Debug/net9.0/TheLawsOfFreach.runtimeconfig.json
+/home/ol/Projects/CSharpPlayersGuide/Exercises/TheLawsOfFreach/bin/Debug/net9.0/TheLawsOfFreach.dll
+/home/ol/Projects/CSharpPlayersGuide/Exercises/TheLawsOfFreach/bin/Debug/net9.0/TheLawsOfFreach.pdb
+/home/ol/Projects/CSharpPlayersGuide/Exercises/TheLawsOfFreach/obj/Debug/net9.0/TheLawsOfFreach.GeneratedMSBuildEditorConfig.editorconfig
+/home/ol/Projects/CSharpPlayersGuide/Exercises/TheLawsOfFreach/obj/Debug/net9.0/TheLawsOfFreach.AssemblyInfoInputs.cache
+/home/ol/Projects/CSharpPlayersGuide/Exercises/TheLawsOfFreach/obj/Debug/net9.0/TheLawsOfFreach.AssemblyInfo.cs
+/home/ol/Projects/CSharpPlayersGuide/Exercises/TheLawsOfFreach/obj/Debug/net9.0/TheLawsOfFreach.csproj.CoreCompileInputs.cache
+/home/ol/Projects/CSharpPlayersGuide/Exercises/TheLawsOfFreach/obj/Debug/net9.0/TheLawsOfFreach.dll
+/home/ol/Projects/CSharpPlayersGuide/Exercises/TheLawsOfFreach/obj/Debug/net9.0/refint/TheLawsOfFreach.dll
+/home/ol/Projects/CSharpPlayersGuide/Exercises/TheLawsOfFreach/obj/Debug/net9.0/TheLawsOfFreach.pdb
+/home/ol/Projects/CSharpPlayersGuide/Exercises/TheLawsOfFreach/obj/Debug/net9.0/TheLawsOfFreach.genruntimeconfig.cache
+/home/ol/Projects/CSharpPlayersGuide/Exercises/TheLawsOfFreach/obj/Debug/net9.0/ref/TheLawsOfFreach.dll

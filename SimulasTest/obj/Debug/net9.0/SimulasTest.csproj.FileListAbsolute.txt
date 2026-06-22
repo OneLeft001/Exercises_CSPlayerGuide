@@ -1,0 +1,14 @@
+/home/ol/Projects/CSharpPlayersGuide/Exercises/SimulasTest/obj/Debug/net9.0/SimulasTest.GeneratedMSBuildEditorConfig.editorconfig
+/home/ol/Projects/CSharpPlayersGuide/Exercises/SimulasTest/obj/Debug/net9.0/SimulasTest.AssemblyInfoInputs.cache
+/home/ol/Projects/CSharpPlayersGuide/Exercises/SimulasTest/obj/Debug/net9.0/SimulasTest.AssemblyInfo.cs
+/home/ol/Projects/CSharpPlayersGuide/Exercises/SimulasTest/obj/Debug/net9.0/SimulasTest.csproj.CoreCompileInputs.cache
+/home/ol/Projects/CSharpPlayersGuide/Exercises/SimulasTest/bin/Debug/net9.0/SimulasTest
+/home/ol/Projects/CSharpPlayersGuide/Exercises/SimulasTest/bin/Debug/net9.0/SimulasTest.deps.json
+/home/ol/Projects/CSharpPlayersGuide/Exercises/SimulasTest/bin/Debug/net9.0/SimulasTest.runtimeconfig.json
+/home/ol/Projects/CSharpPlayersGuide/Exercises/SimulasTest/bin/Debug/net9.0/SimulasTest.dll
+/home/ol/Projects/CSharpPlayersGuide/Exercises/SimulasTest/bin/Debug/net9.0/SimulasTest.pdb
+/home/ol/Projects/CSharpPlayersGuide/Exercises/SimulasTest/obj/Debug/net9.0/SimulasTest.dll
+/home/ol/Projects/CSharpPlayersGuide/Exercises/SimulasTest/obj/Debug/net9.0/refint/SimulasTest.dll
+/home/ol/Projects/CSharpPlayersGuide/Exercises/SimulasTest/obj/Debug/net9.0/SimulasTest.pdb
+/home/ol/Projects/CSharpPlayersGuide/Exercises/SimulasTest/obj/Debug/net9.0/SimulasTest.genruntimeconfig.cache
+/home/ol/Projects/CSharpPlayersGuide/Exercises/SimulasTest/obj/Debug/net9.0/ref/SimulasTest.dll

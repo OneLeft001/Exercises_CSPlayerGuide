@@ -1,0 +1,15 @@
+/home/ol/Projects/CSharpPlayersGuide/Exercises/TheColor/TheColor/bin/Debug/net9.0/TheColor
+/home/ol/Projects/CSharpPlayersGuide/Exercises/TheColor/TheColor/bin/Debug/net9.0/TheColor.deps.json
+/home/ol/Projects/CSharpPlayersGuide/Exercises/TheColor/TheColor/bin/Debug/net9.0/TheColor.runtimeconfig.json
+/home/ol/Projects/CSharpPlayersGuide/Exercises/TheColor/TheColor/bin/Debug/net9.0/TheColor.dll
+/home/ol/Projects/CSharpPlayersGuide/Exercises/TheColor/TheColor/bin/Debug/net9.0/TheColor.pdb
+/home/ol/Projects/CSharpPlayersGuide/Exercises/TheColor/TheColor/obj/Debug/net9.0/TheColor.GeneratedMSBuildEditorConfig.editorconfig
+/home/ol/Projects/CSharpPlayersGuide/Exercises/TheColor/TheColor/obj/Debug/net9.0/TheColor.AssemblyInfoInputs.cache
+/home/ol/Projects/CSharpPlayersGuide/Exercises/TheColor/TheColor/obj/Debug/net9.0/TheColor.AssemblyInfo.cs
+/home/ol/Projects/CSharpPlayersGuide/Exercises/TheColor/TheColor/obj/Debug/net9.0/TheColor.csproj.CoreCompileInputs.cache
+/home/ol/Projects/CSharpPlayersGuide/Exercises/TheColor/TheColor/obj/Debug/net9.0/TheColor.sourcelink.json
+/home/ol/Projects/CSharpPlayersGuide/Exercises/TheColor/TheColor/obj/Debug/net9.0/TheColor.dll
+/home/ol/Projects/CSharpPlayersGuide/Exercises/TheColor/TheColor/obj/Debug/net9.0/refint/TheColor.dll
+/home/ol/Projects/CSharpPlayersGuide/Exercises/TheColor/TheColor/obj/Debug/net9.0/TheColor.pdb
+/home/ol/Projects/CSharpPlayersGuide/Exercises/TheColor/TheColor/obj/Debug/net9.0/TheColor.genruntimeconfig.cache
+/home/ol/Projects/CSharpPlayersGuide/Exercises/TheColor/TheColor/obj/Debug/net9.0/ref/TheColor.dll

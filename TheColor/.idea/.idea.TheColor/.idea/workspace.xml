@@ -7,9 +7,7 @@
     <option name="autoReloadType" value="SELECTIVE" />
   </component>
   <component name="ChangeListManager">
-    <list default="true" id="d511dece-0808-4bf3-8200-a7fd29f684c7" name="Changes" comment="">
-      <change afterPath="$PROJECT_DIR$/TheColor/Color.cs" afterDir="false" />
-    </list>
+    <list default="true" id="d511dece-0808-4bf3-8200-a7fd29f684c7" name="Changes" comment="" />
     <option name="SHOW_DIALOG" value="false" />
     <option name="HIGHLIGHT_CONFLICTS" value="true" />
     <option name="HIGHLIGHT_NON_ACTIVE_CHANGELIST" value="false" />
@@ -77,7 +75,7 @@
       <option name="number" value="Default" />
       <option name="presentableId" value="Default" />
       <updated>1784235829804</updated>
-      <workItem from="1784235831007" duration="2017000" />
+      <workItem from="1784235831007" duration="2079000" />
     </task>
     <servers />
   </component>

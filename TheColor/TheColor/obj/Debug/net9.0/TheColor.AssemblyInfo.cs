@@ -13,7 +13,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("TheColor")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+9b41f87bb30af77766bb9ffe9f90c59d1e47dc55")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+00a718e44f3cf71737e9e389ed5b809b7530a205")]
 [assembly: System.Reflection.AssemblyProductAttribute("TheColor")]
 [assembly: System.Reflection.AssemblyTitleAttribute("TheColor")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]
